@@ -1,0 +1,16 @@
+{
+  "orig_classes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "resample_to": 500,
+  "orig_fs": 5000,
+  "target_length_2d": 43,
+  "stft_params": {
+    "fs": 500,
+    "nperseg": 32,
+    "noverlap": 16
+  }
+}
